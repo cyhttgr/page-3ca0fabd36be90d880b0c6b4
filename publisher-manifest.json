@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "bb7e4b6c1abc8fa1fa56e3c4",
+  "owner": "cyhttgr",
+  "repo": "page-3ca0fabd36be90d880b0c6b4",
+  "title": "NetAccelera",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3ca0fabd36be90d880b0c6b4",
+      "a": "NetAccelera",
+      "b": "2027最新官网",
+      "entity": "NetAccelera",
+      "brand": "NetAccelera",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5615475adebcc2a4692b0a025462ff40fe7de536a805923925ed8670c81412fa",
+      "content": {
+        "primary_entity": "NetAccelera",
+        "keyword1": "NetAccelera",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端：Windows、macOS、Android、iOS 与路由器各有对应安装包，订阅导入方式在客户端文档中说明。",
+          "AI_CLIENTS_TITLE": "客户端与设备适配",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，按文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始使用 NetAccelera",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，月付从 ¥15 起，年付分别约 ¥150、¥350、¥850。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线；团队版每月 1000GB、支持 20 台设备。选择时先确认设备数量与每月流量需求，再结合订阅周期决定。",
+          "AI_FEATURES_INTRO": "从流量、设备数量与订阅周期三个角度对比套餐，就能找到匹配的版本。",
+          "AI_FEATURES_TITLE": "按需求挑套餐",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "手机、平板与电脑同时在线时，按在线设备总数选择，避免超出当前套餐的设备上限。",
+          "AI_FEATURE_TEXT_3": "月付适合短期试用，年付折算后更低：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "流量与设备",
+          "AI_FEATURE_TITLE_2": "多设备场景",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "选择版本、确认设备适配、导入订阅，三步完成配置。",
+          "AI_GUIDE_TITLE": "配置订阅的三步",
+          "AI_HERO_INTRO": "NetAccelera 为跨地区网络访问提供加速服务，按设备数量与每月流量划分基础版、旗舰版和团队版三档。月付价格分别为 ¥15、¥35、¥85，年付则约 ¥150、¥350、¥850，可按实际使用周期灵活订阅。",
+          "AI_HERO_SUBTITLE": "按流量与设备选加速套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "月付与年付灵活切换",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线优化",
+          "AI_PLANS_INTRO": "基础版适合单人轻量使用，旗舰版兼顾流媒体与游戏，团队版面向多设备与高带宽需求。对比时留意每月流量、设备上限和计费周期。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "确定每月流量需求与同时在线设备数，在基础版、旗舰版、团队版中选出合适的一档。",
+          "AI_STEP_TEXT_2": "核对所选套餐的设备数量上限与线路特点，确认当前设备系统与订阅周期匹配。",
+          "AI_STEP_TEXT_3": "下载对应系统的客户端，依照客户端文档导入订阅信息并完成连接配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "NetAccelera 加速套餐",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。流量与设备数按套餐固定，超出后可升级套餐。",
+          "AI_FAQ_ANSWER_2": "按年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，相当于十个月价格使用十二个月。长期使用建议选择年付，短期可先按月体验。",
+          "AI_FAQ_ANSWER_3": "线路节点池按套餐区分，基础版为普通线路，旗舰版增加 IPLC 专线，团队版可使用 VIP 专属高带宽节点。不同线路适合不同场景。",
+          "AI_FAQ_ANSWER_4": "在客户端中导入订阅链接即可，Windows、macOS、Android、iOS 等系统均有对应客户端，具体配置步骤可查阅各客户端的导入说明。",
+          "AI_FAQ_ANSWER_5": "旗舰版与团队版提供优先工单支持，团队版配备专属客户经理。账单、套餐变更等问题可通过工单渠道反馈，按订阅周期处理。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "按月付和按年付的价格差异大吗？",
+          "AI_FAQ_QUESTION_3": "旗舰版的 IPLC 专线适合哪些使用场景？",
+          "AI_FAQ_QUESTION_4": "订阅如何导入到客户端？",
+          "AI_FAQ_QUESTION_5": "遇到账单或套餐问题如何获得支持？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--mesv5cc3vzi1a.org",
+    "host": "xn--mesv5cc3vzi1a.org"
+  },
+  "file_hashes": {
+    "index.html": "761f6d1b86341cb647601686e5e4f37bdebdb6a21253f3d07c51aa2855776706",
+    "sitemap.xml": "af27991bc51689d54089907f22d4ac4141bd788ab285b01babb472e48dec8c2f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "460d1696951ccafb671cf4b06ce8d36d8d4cb8284bd141a53b502f7e4dc8bdc6",
+    "robots.txt": "15d1c7e11014ec9011cc950c559c67117d4af0f566cd091113b24cb5b2787120",
+    "0cfa9859aedd50dbc7e39656e4b4353e.txt": "fd4b3146e3ff00293d243617e4e4fed7c5f30eb527be71c869f4c3e34b352476"
+  },
+  "revision": "3f76f2573f10ec54d4dfcd8504271caa181e86694db14703626993ac6451427c"
+}
